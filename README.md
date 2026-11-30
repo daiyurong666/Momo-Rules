@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/daiyurong666/Momo-Rules/main/Momo-Proxy.list, 
 
 - `Momo-Proxy.list`：需代理 75 条（AV 来源站 / 黄果 / 买瓜 / 刮削 / 磁力 / 站点图鉴）。
 - `Momo-Direct.list`：必须直连 9 条（115 / 迅雷 / 代理出口反被 WAF 403 的站点），需排在 Proxy 之前。
-- raw 链接在大陆需经代理解析时，可改用 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/daiyurong666/Momo-Rules@main/Momo-Proxy.list`。
+- `raw.githubusercontent.com` 的拉取本身需经代理（Loon 远程规则更新走自身代理即可）。
 
 ## 更新记录
 
